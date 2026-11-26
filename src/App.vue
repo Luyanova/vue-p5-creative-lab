@@ -9,7 +9,8 @@ const navLinks = [
   { to: '/', label: 'Accueil' },
   { to: '/image-trail', label: 'Image Trail' },
   { to: '/grid-trail', label: 'Grid Trail' },
-  { to: '/documentation', label: 'Documentation' }
+  { to: '/documentation', label: 'Documentation' },
+  { to: '/creatif', label: 'Créatif' }
 ]
 
 // Ferme automatiquement le menu mobile lors d'un changement de route

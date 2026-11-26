@@ -22,6 +22,11 @@ const router = createRouter({
       path: '/documentation',
       name: 'documentation',
       component: () => import('@/views/DocumentationView.vue')
+    },
+    {
+      path: '/creatif',
+      name: 'creatif',
+      component: () => import('@/views/CreatifView.vue')
     }
   ]
 })
