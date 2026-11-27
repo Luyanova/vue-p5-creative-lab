@@ -27,6 +27,10 @@ const router = createRouter({
       path: '/creatif',
       name: 'creatif',
       component: () => import('@/views/CreatifView.vue')
+    },
+    {
+      path: '/:pathMatch(.*)*',
+      redirect: '/'
     }
   ]
 })
